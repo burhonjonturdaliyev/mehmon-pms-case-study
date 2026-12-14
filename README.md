@@ -93,6 +93,6 @@ Runs locally with `pnpm` or fully containerised with Docker Compose.
 
 <div align="center">
 
-Built by **[Burkhonjon Turdaliyev](https://github.com/burhonjonturdaliyev)** · [LinkedIn](https://www.linkedin.com/in/burhonjonturdialiyev/) · [Telegram](https://t.me/TBA_003)
+Built by **[Burkhonjon Turdialiev](https://github.com/burhonjonturdaliyev)** · [LinkedIn](https://www.linkedin.com/in/burhonjonturdialiyev/) · [Telegram](https://t.me/TBA_003)
 
 </div>
